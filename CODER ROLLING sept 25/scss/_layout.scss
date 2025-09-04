@@ -1,0 +1,20 @@
+.hero {
+  @include flex-center;
+  text-align: center;
+  height: 100vh;
+  background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+              url('https://source.unsplash.com/1600x800/?indoor-cycling,spinning') center/cover no-repeat;
+  color: $light-color;
+
+  h1, p, a {
+    animation: fadeInUp 1s ease forwards;
+  }
+}
+
+.navbar-brand {
+  color: $accent-color !important;
+}
+
+footer {
+  font-size: 0.9rem;
+}

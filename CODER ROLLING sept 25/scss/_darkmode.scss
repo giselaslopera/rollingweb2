@@ -1,0 +1,13 @@
+.dark-mode {
+  background-color: $dark-color;
+  color: $light-color;
+
+  header, footer, .navbar {
+    background-color: darken($dark-color, 5%);
+  }
+
+  .card {
+    background: lighten($dark-color, 10%);
+    color: $light-color;
+  }
+}

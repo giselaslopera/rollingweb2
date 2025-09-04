@@ -1,0 +1,16 @@
+body {
+  font-family: $font-main;
+  background-color: $light-color;
+  color: $dark-color;
+  margin: 0;
+  padding: 0;
+  transition: background 0.3s, color 0.3s;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+}
+
+a {
+  text-decoration: none;
+}

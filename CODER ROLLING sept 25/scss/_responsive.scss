@@ -1,0 +1,11 @@
+@include respond(mobile) {
+  .hero {
+    height: 70vh;
+    h1 { font-size: 1.8rem; }
+    p { font-size: 1rem; }
+  }
+
+  .card {
+    margin-bottom: 20px;
+  }
+}

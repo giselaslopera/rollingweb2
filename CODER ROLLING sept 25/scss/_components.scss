@@ -1,0 +1,21 @@
+.btn-accent {
+  background-color: $primary-color;
+  border: none;
+  color: $light-color;
+  font-weight: bold;
+  transition: background 0.3s;
+
+  &:hover {
+    background-color: $primary-hover;
+    color: $light-color;
+  }
+}
+
+.card {
+  border: none;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  &:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+  }
+}
